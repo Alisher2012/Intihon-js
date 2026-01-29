@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>DevFinder</title>
+  <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>devfinder</h1>
+      <button id="themeToggle">DARK 🌙</button>
+    </header>
+
+    <div class="search">
+      <input type="text" id="searchInput" placeholder="Search GitHub username..." />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="card" id="profile">
+      <img id="avatar" src="https://github.com/octocat.png" alt="avatar">
+
+      <div class="info">
+        <div class="top">
+          <h2 id="name">The Octocat</h2>
+          <span id="joined">Joined 25 Jan 2011</span>
+        </div>
+
+        <p id="bio">This profile has no bio</p>
+
+        <div class="stats">
+          <div>
+            <span>Repos</span>
+            <strong id="repos">8</strong>
+          </div>
+          <div>
+            <span>Followers</span>
+            <strong id="followers">3938</strong>
+          </div>
+          <div>
+            <span>Following</span>
+            <strong id="following">9</strong>
+          </div>
+        </div>
+
+        <div class="links">
+          <span id="location">San Francisco</span>
+          <a id="blog" href="#" target="_blank">https://github.blog</a>
+          <span id="twitter">Not Available</span>
+          <span id="company">@github</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>

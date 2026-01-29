@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f8ff;
+  color: #2b3442;
+}
+
+body.dark {
+  background: #141d2f;
+  color: #ffffff;
+}
+
+.app {
+  width: 700px;
+  margin: 50px auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search {
+  margin: 20px 0;
+  display: flex;
+}
+
+.search input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.search button {
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  display: flex;
+  border-radius: 10px;
+}
+
+body.dark .card {
+  background: #1e2a47;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+.info {
+  margin-left: 20px;
+  width: 100%;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  background: #f6f8ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+body.dark .stats {
+  background: #141d2f;
+}
+
+.stats div {
+  text-align: center;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
