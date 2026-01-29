@@ -67,3 +67,28 @@ function loadUser() {
       console.error(err);
     });
 }
+
+
+
+const darkTheme = document.getElementById("darkTheme");
+
+// загрузка темы
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark_theme");
+  darkTheme.classList.remove("fa-moon");
+  darkTheme.classList.add("fa-sun");
+}
+
+darkTheme.addEventListener("click", () => {
+  const isDark = document.body.classList.toggle("dark_theme");
+
+  if (isDark) {
+    darkTheme.classList.remove("fa-moon");
+    darkTheme.classList.add("fa-sun");
+    localStorage.setItem("theme", "dark");
+  } else {
+    darkTheme.classList.add("fa-moon");
+    darkTheme.classList.remove("fa-sun");
+    localStorage.setItem("theme", "light");
+  }
+});

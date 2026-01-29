@@ -86,3 +86,26 @@ body.dark .stats {
   flex-wrap: wrap;
   gap: 10px;
 }
+
+
+
+
+body {
+  background: #f6f8ff;
+  color: #2b3442;
+}
+
+/* DARK */
+body.dark_theme {
+  background: #141d2f;
+  color: #ffffff;
+}
+
+body.dark_theme .card,
+body.dark_theme .search-box {
+  background: #1e2a47;
+}
+
+body.dark_theme .stats {
+  background: #141d2f;
+}

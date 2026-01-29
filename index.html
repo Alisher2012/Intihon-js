@@ -4,18 +4,21 @@
   <meta charset="UTF-8" />
   <title>DevFinder</title>
   <link rel="stylesheet" href="./main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-<body>
+<body class="light">
   <div class="app">
     <header class="header">
       <h1>devfinder</h1>
-      <button id="themeToggle">DARK 🌙</button>
+      <!-- <button id="themeToggle">DARK 🌙</button> -->
+       <i id="darkTheme" class="fa-solid fa-moon"></i>
     </header>
 
     <div class="search">
       <input type="text" id="searchInput" placeholder="Search GitHub username..." />
       <button id="searchBtn">Search</button>
     </div>
+      
 
     <div class="card" id="profile">
       <img id="avatar" src="https://github.com/octocat.png" alt="avatar">
